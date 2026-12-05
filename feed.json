@@ -1,6 +1,150 @@
 {
-  "LAST_UPDATED": "2026-12-05T17:25:00+03:00",
+  "LAST_UPDATED": "2026-12-05T23:12:00+03:00",
   "posts": [
+    {
+      "id": "2129306946142614005",
+      "handle": "SPAregions",
+      "text": "https://t.co/gpWpc4AChE",
+      "timestamp": "2026-12-05T20:08:31Z",
+      "likes": 3,
+      "reposts": 4
+    },
+    {
+      "id": "2129306678134759441",
+      "handle": "SPAregions",
+      "text": "https://t.co/mg7gJ0O6MB",
+      "timestamp": "2026-12-05T20:07:27Z",
+      "likes": 8,
+      "reposts": 5
+    },
+    {
+      "id": "2129301964211073485",
+      "handle": "SPAregions",
+      "text": "أمير منطقة القصيم يطّلع على الحرف اليدوية والصناعات التراثية في دار بريدة التراثية.\nhttps://www.spa.gov.sa/N2743887\n#واس",
+      "timestamp": "2026-12-05T19:48:43Z",
+      "likes": 0,
+      "reposts": 1
+    },
+    {
+      "id": "2129301961430143233",
+      "handle": "SPAregions",
+      "text": "أمير منطقة القصيم يلتقي وزير السياحة في دار بريدة التراثية.\nhttps://www.spa.gov.sa/N2743885\n#واس",
+      "timestamp": "2026-12-05T19:48:42Z",
+      "likes": 6,
+      "reposts": 2
+    },
+    {
+      "id": "2129297299239239779",
+      "handle": "Spa_Eng",
+      "text": "Regional Quartet Foreign Ministers Hold Seventh Meeting on Sidelines of Doha Forum 2026\nhttps://www.spa.gov.sa/en/N2743837\n#SPAGOV",
+      "timestamp": "2026-12-05T19:30:11Z",
+      "likes": 4,
+      "reposts": 3
+    },
+    {
+      "id": "2129296389574365228",
+      "handle": "SPAregions",
+      "text": "مركز الملك سلمان للإغاثة يشارك في الاجتماع العاشر لكبار المسؤولين في الشأن الإنساني لسوريا.\nhttps://www.spa.gov.sa/N2743877\n#واس",
+      "timestamp": "2026-12-05T19:26:34Z",
+      "likes": 18,
+      "reposts": 9
+    },
+    {
+      "id": "2129289703686066627",
+      "handle": "Saudi_Gazette",
+      "text": "Five people have been killed and 14 wounded after gunmen attacked a camp at a copper and gold mining project in the southwestern Pakistani province of Balochistan.\nhttps://saudigazette.com.sa/article/666753/world/five-killed-and-hostages-seized-in-militant-attack-on-mining-project-in-pakistan",
+      "timestamp": "2026-12-05T19:00:00Z",
+      "likes": 6,
+      "reposts": 0
+    },
+    {
+      "id": "2129285800810447311",
+      "handle": "SPAregions",
+      "text": "مركز الملك سلمان للإغاثة يوزّع مساعدات إيوائية متنوعة في مديرية طور الباحة بمحافظة لحج ويواصل ضخ المياه الصالحة للشرب في مديرية المظفر بتعز.\n#واس",
+      "timestamp": "2026-12-05T18:44:29Z",
+      "likes": 35,
+      "reposts": 33
+    },
+    {
+      "id": "2129278613027696808",
+      "handle": "SPAregions",
+      "text": "البرلمان العربي يدين الاعتداء الحوثي الإرهابي على ميناء فرسان بالمملكة.\nhttps://www.spa.gov.sa/N2743816\n#واس",
+      "timestamp": "2026-12-05T18:15:56Z",
+      "likes": 26,
+      "reposts": 9
+    },
+    {
+      "id": "2129278227604730311",
+      "handle": "SPAqualitylife",
+      "text": "حديقة ذي عين بالباحة.. وجهة شتوية تتناغم فيها الطبيعة مع الموروث العمراني.\nhttps://www.spa.gov.sa/N2743812\n#واس",
+      "timestamp": "2026-12-05T18:14:24Z",
+      "likes": 9,
+      "reposts": 6
+    },
+    {
+      "id": "2129260876830220394",
+      "handle": "SPAqualitylife",
+      "text": "أجواء محافظة الوجه.. استمتاع بجمال البحر ومشاهد الغروب.\nhttps://www.spa.gov.sa/N2743790\n#واس",
+      "timestamp": "2026-12-05T17:05:27Z",
+      "likes": 25,
+      "reposts": 20
+    },
+    {
+      "id": "2129259504298799354",
+      "handle": "Saudi_Gazette",
+      "text": "Saudi Foreign Minister Prince Faisal bin Farhan met with Iranian Foreign Minister Abbas Araghchi on Saturday on the sidelines of the Doha Forum 2026 where they discusses the regional developments.\nhttps://saudigazette.com.sa/article/666751/saudi-arabia/saudi-iranian-fma-discuss-diplomatic-efforts-to-resolve-outstanding-issues-at-doha-forum",
+      "timestamp": "2026-12-05T17:00:00Z",
+      "likes": 6,
+      "reposts": 5
+    },
+    {
+      "id": "2129246806156693917",
+      "handle": "SPAqualitylife",
+      "text": "جدة.. جماليات معمارية تعكس هوية المكان.\n#واس",
+      "timestamp": "2026-12-05T16:09:32Z",
+      "likes": 117,
+      "reposts": 39
+    },
+    {
+      "id": "2129245670687346848",
+      "handle": "SPAqualitylife",
+      "text": "مسجد الغمامة بالمدينة المنورة.. إرث نبوي ومعلم معماري عريق.\nhttps://www.spa.gov.sa/N2743731\n#واس",
+      "timestamp": "2026-12-05T16:05:02Z",
+      "likes": 66,
+      "reposts": 24
+    },
+    {
+      "id": "2129244419664892111",
+      "handle": "Saudi_Gazette",
+      "text": "The Ministry of Foreign Affairs expressed Saudi Arabia's strong condemnation and denunciation of the armed attack targeting a camp housing workers at the Reko Diq mine in Balochistan Province in Pakistan.\nhttps://saudigazette.com.sa/article/666750/saudi-arabia/saudi-arabia-strongly-condemns-attack-on-workers-camp-in-pakistan",
+      "timestamp": "2026-12-05T16:00:03Z",
+      "likes": 43,
+      "reposts": 10
+    },
+    {
+      "id": "2129244412253265949",
+      "handle": "SPAqualitylife",
+      "text": "مساء مدينة جدة.\n#واس",
+      "timestamp": "2026-12-05T16:00:01Z",
+      "likes": 180,
+      "reposts": 51
+    },
+    {
+      "id": "2129234575041913246",
+      "handle": "Saudi_Gazette",
+      "text": "#VIDEO: Newly released footage shows the Coalition destroying a ballistic missile launcher in Yemen’s Hajjah governorate on December 2, 2026. The Coalition said the Houthi terrorist militia used the launcher in its attempted attack on Saudi Arabia’s Jazan region that day.",
+      "timestamp": "2026-12-05T15:20:56Z",
+      "likes": 64,
+      "reposts": 49
+    },
+    {
+      "id": "2129148561115758745",
+      "handle": "spagov",
+      "text": "#خادم_الحرمين_الشريفين وسمو #ولي_العهد يهنئان ملك مملكة تايلند بمناسبة ذكرى اليوم الوطني لبلاده.\n#واس",
+      "timestamp": "2026-12-05T09:39:09Z",
+      "likes": 267,
+      "reposts": 88
+    },
     {
       "id": "2129216587274072515",
       "handle": "SPAregions",
@@ -16,6 +160,22 @@
       "timestamp": "2026-12-05T13:58:42Z",
       "likes": 72,
       "reposts": 28
+    },
+    {
+      "id": "2128903840204226808",
+      "handle": "spagov",
+      "text": "#الديوان_الملكي: وفاة صاحبة السمو الأميرة نوف بنت فيصل بن سعود آل عبدالرحمن آل سعود، وسيصلى عليها -إن شاء الله- يوم غدٍ السبت الموافق 25 / 6 / 1448هـ، بعد صلاة العصر بجامع الإمام تركي بن عبدالله في مدينة الرياض.\n#واس",
+      "timestamp": "2026-12-04T17:26:43Z",
+      "likes": 489,
+      "reposts": 180
+    },
+    {
+      "id": "2128845175636234289",
+      "handle": "spagov",
+      "text": "سمو #ولي_العهد يهنئ رئيس وزراء مملكة السويد بمناسبة إعادة انتخابه رئيسًا للوزراء.\n#واس",
+      "timestamp": "2026-12-04T13:33:36Z",
+      "likes": 436,
+      "reposts": 135
     }
   ]
 }
