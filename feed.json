@@ -1,28 +1,116 @@
 {
-  "LAST_UPDATED": "2026-12-07T09:16:00+03:00",
+  "LAST_UPDATED": "2026-12-07T15:16:00+03:00",
   "posts": [
+    {
+      "id": "2129911299916382246",
+      "handle": "SPAregions",
+      "text": "محافظ الخرج يستقبل الرئيس التنفيذي لمعهد الصناعات الغذائية.\nhttps://www.spa.gov.sa/N2745249\n#واس",
+      "timestamp": "2026-12-07T12:10:00Z",
+      "likes": 4,
+      "reposts": 1
+    },
+    {
+      "id": "2129910142242083180",
+      "handle": "SPAregions",
+      "text": "أمير منطقة الرياض يستقبل محافظ المجمعة ورئيس وأعضاء مجلس إدارة الغرفة التجارية بالمحافظة.\nhttps://www.spa.gov.sa/N2745224\n#واس",
+      "timestamp": "2026-12-07T12:05:24Z",
+      "likes": 2,
+      "reposts": 1
+    },
+    {
+      "id": "2129910041754964247",
+      "handle": "SPAregions",
+      "text": "نائب أمير منطقة الجوف يستقبل رئيس جامعة الجوف.\nhttps://www.spa.gov.sa/N2745227\n#واس",
+      "timestamp": "2026-12-07T12:05:00Z",
+      "likes": 2,
+      "reposts": 1
+    },
+    {
+      "id": "2129908906503598497",
+      "handle": "SPAregions",
+      "text": "أمير الباحة يسلّم شهادات الامتثال للسلامة الإسعافية لعدد من الكليات التقنية بالمنطقة.\nhttps://www.spa.gov.sa/N2745153\n#واس",
+      "timestamp": "2026-12-07T12:00:29Z",
+      "likes": 2,
+      "reposts": 0
+    },
+    {
+      "id": "2129901997973266829",
+      "handle": "SPAregions",
+      "text": "أمير المنطقة الشرقية يرعى توقيع اتفاقية تعاون بين بنك التنمية الاجتماعية والشركة المطورة لمشروع \"المدينة العالمية بالدمام\".\nhttps://www.spa.gov.sa/N2745173\n#واس",
+      "timestamp": "2026-12-07T11:33:02Z",
+      "likes": 5,
+      "reposts": 2
+    },
+    {
+      "id": "2129901586109337640",
+      "handle": "KSAMOFA",
+      "text": "#الرياض | سعادة وكيل الوزارة للشؤون السياسية السفير الدكتور #سعود_الساطي يستقبل سعادة سفيرة جمهورية العراق لدى المملكة السيدة صفية طالب السهيل، حيث ودعت سعادته بمناسبة انتهاء فترة عملها سفيرةً لبلادها لدى المملكة، مثمناً الجهود الطيبة التي بذلتها سعادتها في توثيق وتعزيز العلاقات بين البلدين.",
+      "timestamp": "2026-12-07T11:31:24Z",
+      "likes": 35,
+      "reposts": 11
+    },
+    {
+      "id": "2129901395944075445",
+      "handle": "KSAMOFA",
+      "text": "#الرياض | سعادة وكيل الوزارة للشؤون القنصلية السفير #خالد_القحطاني يستقبل سعادة سفير الجمهورية الإسلامية الموريتانية لدى المملكة السيد المختار ولد داهي، ويناقشان الموضوعات القنصلية ذات الاهتمام المشترك.",
+      "timestamp": "2026-12-07T11:30:39Z",
+      "likes": 34,
+      "reposts": 11
+    },
+    {
+      "id": "2129898968033247471",
+      "handle": "SPAregions",
+      "text": "أمير منطقة الرياض يستقبل وزير الشؤون الإسلامية والدعوة والإرشاد.\nhttps://www.spa.gov.sa/N2745172\n#واس",
+      "timestamp": "2026-12-07T11:21:00Z",
+      "likes": 18,
+      "reposts": 12
+    },
+    {
+      "id": "2129897912234643772",
+      "handle": "SPAregions",
+      "text": "نائب أمير المنطقة الشرقية يطّلع على أبرز أعمال وبرامج جمعية مبرة الإحسان الأهلية بالخبر.\nhttps://www.spa.gov.sa/N2745162\n#واس",
+      "timestamp": "2026-12-07T11:16:48Z",
+      "likes": 6,
+      "reposts": 3
+    },
+    {
+      "id": "2129894942654996588",
+      "handle": "SPAregions",
+      "text": "نائب أمير جازان يطّلع على برامج ومبادرات جامعة جازان.\nhttps://www.spa.gov.sa/N2745158\n#واس",
+      "timestamp": "2026-12-07T11:05:00Z",
+      "likes": 3,
+      "reposts": 0
+    },
+    {
+      "id": "2129848397867954676",
+      "handle": "Saudi_Gazette",
+      "text": "Security patrols in Al-Qunfudhah governorate in the Makkah region arrested a Pakistani resident for trafficking 16,250 pills that are subject to medical regulation, concealed inside his vehicle.\nhttps://saudigazette.com.sa/article/666771/saudi-arabia/pakistani-arrested-for-trafficking-16250-regulated-pills",
+      "timestamp": "2026-12-07T08:00:03Z",
+      "likes": 11,
+      "reposts": 2
+    },
+    {
+      "id": "2129833291905925506",
+      "handle": "Saudi_Gazette",
+      "text": "Minister of Finance Mohammed Al-Jadaan has approved the Executive Regulations of the new Government Tenders and Procurement Law.\nhttps://saudigazette.com.sa/article/666769/saudi-arabia/saudi-arabia-allows-subcontracting-of-maximum-50-of-contract-value",
+      "timestamp": "2026-12-07T07:00:01Z",
+      "likes": 3,
+      "reposts": 0
+    },
     {
       "id": "2129818194215088457",
       "handle": "Saudi_Gazette",
       "text": "Saudi Minister of Defense Prince Khalid bin Salman received on Sunday a phone call from Iraqi Minister of Defense Nayef Al-Shammari.\nhttps://saudigazette.com.sa/article/666774/saudi-arabia/saudi-iraqi-defense-ministers-discuss-enhancing-military-cooperation",
       "timestamp": "2026-12-07T06:00:02Z",
-      "likes": 0,
-      "reposts": 0
-    },
-    {
-      "id": "2129816465717227804",
-      "handle": "SPAregions",
-      "text": "الرئيس الشيشاني يُغادر المدينة المنورة.\nhttps://www.spa.gov.sa/N2745003\n#واس",
-      "timestamp": "2026-12-07T05:53:10Z",
-      "likes": 13,
-      "reposts": 3
+      "likes": 7,
+      "reposts": 1
     },
     {
       "id": "2129787994164867323",
       "handle": "Saudi_Gazette",
       "text": "A surfer in his 20s has died following a suspected shark attack off Handkerchief Beach in Narooma, in Australia's southeastern state of New South Wales.\nhttps://saudigazette.com.sa/article/666762/world/surfer-killed-in-suspected-shark-attack-off-australias-southeastern-coast",
       "timestamp": "2026-12-07T04:00:02Z",
-      "likes": 0,
+      "likes": 2,
       "reposts": 0
     },
     {
@@ -32,22 +120,6 @@
       "timestamp": "2026-12-07T04:00:00Z",
       "likes": 22,
       "reposts": 13
-    },
-    {
-      "id": "2129727592270037079",
-      "handle": "Saudi_Gazette",
-      "text": "Lawyers for Luigi Mangione have asked a US federal judge to sentence him to no more than 25 years in prison for the 2024 killing of UnitedHealthcare CEO Brian Thompson, while prosecutors are seeking life imprisonment.\nhttps://saudigazette.com.sa/article/666760/world/luigi-mangione-seeks-maximum-25-year-prison-sentence-for-killing-unitedhealthcare-ceo",
-      "timestamp": "2026-12-07T00:00:01Z",
-      "likes": 1,
-      "reposts": 0
-    },
-    {
-      "id": "2129715148394762398",
-      "handle": "Saudi_Gazette",
-      "text": "Former Israeli Military Chief Gadi Eisenkot announced that he has the backing to form Israel's new government and replace Benjamin Netanyahu as prime minister.\nhttps://saudigazette.com.sa/article/666773/world/eisenkot-set-to-become-israels-new-prime-minister-ousting-netanyahu",
-      "timestamp": "2026-12-06T23:10:34Z",
-      "likes": 5,
-      "reposts": 0
     },
     {
       "id": "2129704431889555927",
@@ -74,36 +146,12 @@
       "reposts": 95
     },
     {
-      "id": "2129683548903002500",
-      "handle": "Saudi_Gazette",
-      "text": "#FRONTPAGE: Major Islamic states call for stronger regional security",
-      "timestamp": "2026-12-06T21:05:00Z",
-      "likes": 11,
-      "reposts": 6
-    },
-    {
       "id": "2129674714708881841",
       "handle": "KSAMOFA",
       "text": "#الدوحة | فخامة الرئيس الدكتور حسن شيخ محمود رئيس جمهورية الصومال الفيدرالية يلتقي معالي نائب وزير الخارجية #وليد_الخريجي @W_Elkhereiji، على هامش منتدى الدوحة 2026م.",
       "timestamp": "2026-12-06T20:29:54Z",
       "likes": 353,
       "reposts": 90
-    },
-    {
-      "id": "2129671634386878546",
-      "handle": "SPAregions",
-      "text": "رئيس جمهورية الصومال يلتقي نائب وزير الخارجية، ويستعرضان علاقات التعاون بين البلدين الشقيقين وسُبل تعزيزها وتطويرها، بالإضافة إلى مناقشة آخر المستجدات على الساحتين الإقليمية والدولية والجهود المبذولة بشأنها.\nhttps://www.spa.gov.sa/N2744856\n#واس",
-      "timestamp": "2026-12-06T20:17:39Z",
-      "likes": 39,
-      "reposts": 17
-    },
-    {
-      "id": "2129670212718862727",
-      "handle": "SPAregions",
-      "text": "RT @SPAeconomic: صناعة مواد البناء والتشييد.. رحلة تحوّل المواد الخام إلى صروح عمرانية عملاقة.\n#واس",
-      "timestamp": "2026-12-06T20:12:00Z",
-      "likes": 0,
-      "reposts": 5
     },
     {
       "id": "2129667345513615680",
@@ -114,67 +162,43 @@
       "reposts": 31
     },
     {
-      "id": "2129666759196360859",
-      "handle": "SPAregions",
-      "text": "رئيس جمهورية الشيشان يصل إلى جدة.\nhttps://www.spa.gov.sa/N2744834\n#واس",
-      "timestamp": "2026-12-06T19:58:17Z",
-      "likes": 128,
-      "reposts": 30
-    },
-    {
-      "id": "2129663427417145557",
-      "handle": "SPAregions",
-      "text": "البحرين تدين بشدة استمرار الاعتداءات الإرهابية الحوثية على المملكة العربية السعودية واستهداف أحد الأبراج المكتبية بمدينة الرياض.\nhttps://www.spa.gov.sa/N2744821\n#واس",
-      "timestamp": "2026-12-06T19:45:02Z",
-      "likes": 21,
-      "reposts": 14
-    },
-    {
-      "id": "2129655119713386759",
-      "handle": "SPAregions",
-      "text": "نائب وزير الخارجية يلتقي عضو مجلس اللوردات البريطاني طارق أحمد، ويناقش معه أبرز القضايا الإقليمية والدولية ذات الاهتمام المشترك والجهود المبذولة بشأنها.\nhttps://www.spa.gov.sa/N2744787\n#واس",
-      "timestamp": "2026-12-06T19:12:02Z",
-      "likes": 9,
-      "reposts": 5
-    },
-    {
       "id": "2129562784987803939",
       "handle": "MOISaudiArabia",
       "text": "وزارة الداخلية تختتم مبادرة \"بلاغ\" بمشاركة 2,083 مشاركة.",
       "timestamp": "2026-12-06T13:05:07Z",
-      "likes": 118,
-      "reposts": 83
+      "likes": 128,
+      "reposts": 93
     },
     {
       "id": "2129546396827341194",
       "handle": "MOISaudiArabia",
       "text": "الأمير عبدالعزيز بن سعود يتلقى اتصالًا هاتفيًا من وزير الداخلية العراقي.",
       "timestamp": "2026-12-06T12:00:00Z",
-      "likes": 506,
-      "reposts": 181
+      "likes": 535,
+      "reposts": 194
     },
     {
       "id": "2129519758559089093",
       "handle": "spagov",
       "text": "#خادم_الحرمين_الشريفين وسمو #ولي_العهد يهنئان رئيس جمهورية فنلندا بمناسبة ذكرى استقلال بلاده.\n#واس",
       "timestamp": "2026-12-06T10:14:09Z",
-      "likes": 265,
-      "reposts": 99
+      "likes": 281,
+      "reposts": 101
     },
     {
       "id": "2129516209439723859",
       "handle": "MOISaudiArabia",
       "text": "خلال أسبوع.. ضبط (25) مخالفًا لنظام البيئة في عدد من مناطق المملكة.\n@SFES_KSA\n@security_gov \n@BG994 \n@GDM_MOI \n#لأجل_بيئة_مستدامة",
       "timestamp": "2026-12-06T10:00:03Z",
-      "likes": 78,
-      "reposts": 55
+      "likes": 82,
+      "reposts": 58
     },
     {
       "id": "2129148561115758745",
       "handle": "spagov",
       "text": "#خادم_الحرمين_الشريفين وسمو #ولي_العهد يهنئان ملك مملكة تايلند بمناسبة ذكرى اليوم الوطني لبلاده.\n#واس",
       "timestamp": "2026-12-05T09:39:09Z",
-      "likes": 369,
+      "likes": 368,
       "reposts": 117
     }
   ]
