@@ -1,1 +1,7 @@
-PLACEHOLDER
+{
+  "LAST_UPDATED": "2026-12-12T01:15:00+03:00",
+  "posts": [
+    {"id": "2131510084362698753", "handle": "SPAregions", "text": "مركز الملك سلمان للإغاثة يدشّن مشروع الاستجابة الطارئة لحماية وإغاثة النازحين في قطاع غزة.\nhttps://www.spa.gov.sa/N2749312\n#واس", "timestamp": "2026-12-11T22:03:00Z", "likes": 17, "reposts": 6},
+    {"id": "2131496669632184339", "handle": "Saudi_Gazette", "text": "#BREAKING: Coalition intercepts and destroys two ballistic missiles launched by the Houthi terrorist militia toward Riyadh.", "timestamp": "2026-12-11T21:09:41Z", "likes": 27, "reposts": 2}
+  ]
+}
