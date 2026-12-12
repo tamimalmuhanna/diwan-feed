@@ -1,20 +1,76 @@
 {
-  "LAST_UPDATED": "2026-12-12T06:05:00+03:00",
+  "LAST_UPDATED": "2026-12-12T11:15:00+03:00",
   "posts": [
+    {
+      "id": "2131661580488122441",
+      "handle": "SPAregions",
+      "text": "\"شارع الدهناء\" أحد الروافد التجارية والسياحية لمهرجان الملك عبدالعزيز للإبل 11.\nhttps://www.spa.gov.sa/ar/w2749459\n#واس",
+      "timestamp": "2026-12-12T08:04:59Z",
+      "likes": 3,
+      "reposts": 4
+    },
+    {
+      "id": "2131660328123658339",
+      "handle": "Saudi_Gazette",
+      "text": "Hundreds of liberal Israelis cheered and danced in the streets of Tel Aviv Thursday evening to celebrate the swearing-in of Gadi Eisenkot’s government as they rejoiced at the fall of their longtime nemesis, Benjamin Netanyahu.\nhttps://saudigazette.com.sa/article/666897/world/jubilant-crowds-cheer-and-dance-in-tel-aviv-streets-after-netanyahus-ouster",
+      "timestamp": "2026-12-12T08:00:01Z",
+      "likes": 0,
+      "reposts": 0
+    },
+    {
+      "id": "2131645233964503215",
+      "handle": "Saudi_Gazette",
+      "text": "A Polish-Sudanese mission has resumed excavation in Sudan’s northern desert after a hiatus imposed by war.\nhttps://saudigazette.com.sa/article/666896/world/archaeologists-resume-digging-at-site-of-medieval-cathedral-in-northern-sudan",
+      "timestamp": "2026-12-12T07:00:02Z",
+      "likes": 5,
+      "reposts": 2
+    },
+    {
+      "id": "2131640010436940194",
+      "handle": "SPAregions",
+      "text": "مركز الملك سلمان للإغاثة يواصل ضخ المياه الصالحة للشرب للنازحين في مديرية المظفر بمحافظة تعز.\nhttps://www.spa.gov.sa/ar/w2749430\n#واس",
+      "timestamp": "2026-12-12T06:39:17Z",
+      "likes": 32,
+      "reposts": 9
+    },
+    {
+      "id": "2131630130732642584",
+      "handle": "Saudi_Gazette",
+      "text": "Following the brutal killing of a Chinese chef in New York City that prompted an outpouring of shock and support across the US, pressure is mounting on celebrities in the country to make public statements protesting the incident.\nhttps://saudigazette.com.sa/article/666899/world/chinese-celebrities-face-pressure-to-speak-out-after-chefs-brutal-killing-in-new-york",
+      "timestamp": "2026-12-12T06:00:01Z",
+      "likes": 0,
+      "reposts": 0
+    },
+    {
+      "id": "2131615031552844007",
+      "handle": "Saudi_Gazette",
+      "text": "Israel's new prime minister, Gadi Eisenkot, has chaired his first cabinet meeting, saying he would work for all the citizens of Israel, whether they voted for his coalition partners or not.\nhttps://saudigazette.com.sa/article/666895/world/eisenkot-chairs-first-cabinet-meeting-after-ousting-netanyahu",
+      "timestamp": "2026-12-12T05:00:01Z",
+      "likes": 0,
+      "reposts": 0
+    },
+    {
+      "id": "2131599928233284093",
+      "handle": "SPAregions",
+      "text": "#الأرصاد: توقعات سماء غائمة جزئيًا إلى غائمة مع هطول أمطار خفيفة إلى متوسطة على تبوك، الجوف والحدود الشمالية، وتكون خفيفة على جازان وعسير، مع تكون الضباب كذلك على مرتفعات الباحة ومكة المكرمة.\n#واس",
+      "timestamp": "2026-12-12T04:00:00Z",
+      "likes": 10,
+      "reposts": 5
+    },
     {
       "id": "2131585223800303691",
       "handle": "SPAregions",
       "text": "التحالف: الدفاع الجوي اعترض ودمر طائرتين مسيرتين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض وغرب المملكة.\n#واس",
       "timestamp": "2026-12-12T03:01:34Z",
-      "likes": 4,
-      "reposts": 1
+      "likes": 202,
+      "reposts": 63
     },
     {
       "id": "2131569730460979572",
       "handle": "Saudi_Gazette",
       "text": "Don McLean, the singer-songwriter whose enigmatic 1971 hit “American Pie” eulogizing “the day the music died” became a nostalgic anthem for generations of listeners, died on Thursday. He was 81.\nhttps://saudigazette.com.sa/article/666893/world/american-pie-singer-don-mclean-dies-at-81",
       "timestamp": "2026-12-12T02:00:01Z",
-      "likes": 0,
+      "likes": 1,
       "reposts": 0
     },
     {
@@ -22,7 +78,7 @@
       "handle": "SPAregions",
       "text": "سمو وزير الخارجية يعرب خلال الاتصال عن إدانة المملكة للتوغلات الإسرائيلية في عددٍ من المناطق السورية، وما صاحبها من انتهاكات واعتداءات على المدنيين، ويؤكد رفض المملكة لانتهاك سيادة سوريا وسلامة أراضيها، وموقفها الداعم لأمن الجمهورية العربية السورية واستقرارها.\n#واس",
       "timestamp": "2026-12-12T00:45:38Z",
-      "likes": 2,
+      "likes": 6,
       "reposts": 3
     },
     {
@@ -30,8 +86,16 @@
       "handle": "SPAregions",
       "text": "سمو وزير الخارجية يجري اتصالًا هاتفيًا بوزير الخارجية السوري، بحثا خلاله العلاقات الثنائية بين البلدين الشقيقين، ومستجدات الأوضاع الإقليمية.\nhttps://www.spa.gov.sa/N2749416\n#واس",
       "timestamp": "2026-12-12T00:45:15Z",
-      "likes": 43,
-      "reposts": 19
+      "likes": 71,
+      "reposts": 30
+    },
+    {
+      "id": "2131550043954196640",
+      "handle": "KSAMOFA",
+      "text": "سمو وزير الخارجية الأمير #فيصل_بن_فرحان @FaisalbinFarhan يجري اتصالاً هاتفياً بمعالي وزير الخارجية والمغتربين في الجمهورية العربية السورية السيد أسعد حسن الشيباني.",
+      "timestamp": "2026-12-12T00:41:47Z",
+      "likes": 525,
+      "reposts": 104
     },
     {
       "id": "2131539534055972949",
@@ -46,16 +110,24 @@
       "handle": "SPAregions",
       "text": "مشاهد من مهرجان الملك عبدالعزيز للإبل في نسخته الـ 11.\n#واس",
       "timestamp": "2026-12-11T22:42:00Z",
-      "likes": 26,
-      "reposts": 9
+      "likes": 42,
+      "reposts": 14
     },
     {
       "id": "2131510084362698753",
       "handle": "SPAregions",
       "text": "مركز الملك سلمان للإغاثة يدشّن مشروع الاستجابة الطارئة لحماية وإغاثة النازحين في قطاع غزة.\nhttps://www.spa.gov.sa/N2749312\n#واس",
       "timestamp": "2026-12-11T22:03:00Z",
-      "likes": 102,
-      "reposts": 56
+      "likes": 161,
+      "reposts": 83
+    },
+    {
+      "id": "2131494972826489025",
+      "handle": "SPAregions",
+      "text": "التحالف: الدفاع الجوي اعترض ودمر صاروخين باليستيين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه الرياض.\n#واس",
+      "timestamp": "2026-12-11T21:02:57Z",
+      "likes": 515,
+      "reposts": 157
     },
     {
       "id": "2131496669632184339",
@@ -70,32 +142,32 @@
       "handle": "SPAqualitylife",
       "text": "#واس",
       "timestamp": "2026-12-11T20:59:38Z",
-      "likes": 12,
-      "reposts": 5
+      "likes": 18,
+      "reposts": 7
     },
     {
       "id": "2131493824274800848",
       "handle": "SPAqualitylife",
       "text": "جبال العلا.. عنصر جذب سياحي بتشكيلاتها الصخرية المتنوعة.\nhttps://www.spa.gov.sa/N2749302\n#واس",
       "timestamp": "2026-12-11T20:58:23Z",
-      "likes": 16,
-      "reposts": 7
+      "likes": 20,
+      "reposts": 11
     },
     {
       "id": "2131464686079996177",
       "handle": "SPAqualitylife",
       "text": "من سفوح الجبال إلى قممها.. 122 عقبة ترسم ملامح التنمية في المملكة.\nhttps://www.spa.gov.sa/N2749231\n#واس",
       "timestamp": "2026-12-11T19:02:36Z",
-      "likes": 12,
-      "reposts": 8
+      "likes": 15,
+      "reposts": 9
     },
     {
       "id": "2131460258254180498",
       "handle": "SPAqualitylife",
       "text": "اليوم العالمي للجبال.. جبال جازان بين تنوع التضاريس وذاكرة الصخور.\nhttps://www.spa.gov.sa/N2749211\n#واس",
       "timestamp": "2026-12-11T18:45:00Z",
-      "likes": 250,
-      "reposts": 63
+      "likes": 283,
+      "reposts": 74
     },
     {
       "id": "2131422510864294348",
@@ -110,16 +182,16 @@
       "handle": "MOISaudiArabia",
       "text": "أبرز أخبار وزارة الداخلية خلال الفترة من 25 جمادى الآخرة إلى 02 رجب 1448هـ، الموافق 05 إلى 11 ديسمبر 2026م. \n\n#الداخلية_في_أسبوع",
       "timestamp": "2026-12-11T10:00:04Z",
-      "likes": 112,
-      "reposts": 66
+      "likes": 128,
+      "reposts": 69
     },
     {
       "id": "2131309677988241804",
       "handle": "spagov",
       "text": "#خادم_الحرمين_الشريفين وسمو #ولي_العهد يهنئان رئيس بوركينا فاسو بمناسبة ذكرى اليوم الوطني لبلاده.\n#واس",
       "timestamp": "2026-12-11T08:46:39Z",
-      "likes": 257,
-      "reposts": 89
+      "likes": 265,
+      "reposts": 90
     },
     {
       "id": "2131057603010798067",
@@ -134,72 +206,8 @@
       "handle": "MOISaudiArabia",
       "text": "#وزارة_الداخلية تحصل على المركز الأول بجائزة الأمير نايف للأمن العربي لعام (2025) في فرع الإبداع الإعلامي الأمني.",
       "timestamp": "2026-12-10T14:00:14Z",
-      "likes": 343,
+      "likes": 347,
       "reposts": 233
-    },
-    {
-      "id": "2130693717681959190",
-      "handle": "spagov",
-      "text": "#خادم_الحرمين_الشريفين وسمو #ولي_العهد يهنئان رئيس جمهورية جامبيا بمناسبة إعادة انتخابه لولاية رئاسية جديدة.\n#واس",
-      "timestamp": "2026-12-09T15:59:03Z",
-      "likes": 304,
-      "reposts": 101
-    },
-    {
-      "id": "2130592306063380798",
-      "handle": "spagov",
-      "text": "#خادم_الحرمين_الشريفين وسمو #ولي_العهد يهنئان رئيسة جمهورية تنزانيا المتحدة بمناسبة ذكرى استقلال بلادها.\n#واس",
-      "timestamp": "2026-12-09T09:16:04Z",
-      "likes": 293,
-      "reposts": 106
-    },
-    {
-      "id": "2130211956367778222",
-      "handle": "spagov",
-      "text": "#خادم_الحرمين_الشريفين وسمو #ولي_العهد يهنئان رئيس الجمهورية العربية السورية بمناسبة ذكرى يوم التحرير لبلاده.\n#واس",
-      "timestamp": "2026-12-08T08:04:42Z",
-      "likes": 4251,
-      "reposts": 1257
-    },
-    {
-      "id": "2130047000632791465",
-      "handle": "spagov",
-      "text": "صدور موافقة #خادم_الحرمين_الشريفين على منح وسام الملك عبدالعزيز من الدرجة الثالثة لـ400 مواطن ومواطنة لتبرع كل منهم بأحد أعضائه الرئيسة.\nhttps://www.spa.gov.sa/ar/w2745795 \n#واس",
-      "timestamp": "2026-12-07T21:09:13Z",
-      "likes": 657,
-      "reposts": 308
-    },
-    {
-      "id": "2130659982689309092",
-      "handle": "MOISaudiArabia",
-      "text": "حماية مقدرات الوطن ومكتسباته .. مسؤولية الجميع.\n\n#اليوم_الدولي_لمكافحة_الفساد",
-      "timestamp": "2026-12-09T13:45:00Z",
-      "likes": 943,
-      "reposts": 674
-    },
-    {
-      "id": "2131494334575063307",
-      "handle": "Saudi_Gazette",
-      "text": "#FRONTPAGE: Saudi Crown Prince to skip G20 summit in Miami to oversee Kingdom’s security: Report",
-      "timestamp": "2026-12-11T21:00:25Z",
-      "likes": 8,
-      "reposts": 6
-    },
-    {
-      "id": "2131486681807372360",
-      "handle": "Saudi_Gazette",
-      "text": "A car bomb exploded in central Kyiv on Friday morning, the first of its kind in the capital in nearly five years of full-scale war, raising the specter of a new tactic of sabotage actions by Russia against Ukraine.\nhttps://saudigazette.com.sa/article/666907/world/car-bomb-attack-in-center-of-kyiv-kills-senior-ukrainian-military-figures",
-      "timestamp": "2026-12-11T20:30:00Z",
-      "likes": 2,
-      "reposts": 1
-    },
-    {
-      "id": "2130478547282374731",
-      "handle": "MOISaudiArabia",
-      "text": "RT @SaudiDCD: #الدفاع_المدني: تعرض أحد الأبراج بمدينة الرياض لاعتداء بمقذوف - جارٍ تحديده من الجهات المختصة - أطلقته الميليشيا الحوثية الإر…",
-      "timestamp": "2026-12-09T01:44:02Z",
-      "likes": 0,
-      "reposts": 2035
     }
   ]
 }
