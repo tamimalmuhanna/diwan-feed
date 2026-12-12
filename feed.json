@@ -1,20 +1,124 @@
 {
-  "LAST_UPDATED": "2026-12-12T11:15:00+03:00",
+  "LAST_UPDATED": "2026-12-12T16:20:00+03:00",
   "posts": [
+    {
+      "id": "2131737798726365669",
+      "handle": "SPAregions",
+      "text": "RT @SPAqualitylife: صورة من السعودية | شاطئ الحريضة في منطقة عسير.\n#واس",
+      "timestamp": "2026-12-12T13:07:51Z",
+      "likes": 0,
+      "reposts": 7
+    },
+    {
+      "id": "2131735828254892307",
+      "handle": "SPAqualitylife",
+      "text": "صورة من السعودية | شاطئ الحريضة في منطقة عسير.\n#واس",
+      "timestamp": "2026-12-12T13:00:01Z",
+      "likes": 7,
+      "reposts": 7
+    },
+    {
+      "id": "2131720735823626366",
+      "handle": "Saudi_Gazette",
+      "text": "Saudi Arabia’s investments in logistics centers have exceeded SR14 billion as the Kingdom continues to expand its ports’ logistics capabilities, enhance operational efficiency and strengthen its position in global trade.\nhttps://saudigazette.com.sa/article/666905/saudi-arabia/saudi-port-logistics-investments-exceed-sr14-billion-as-jeddah-islamic-port-breaks-container-handling-record",
+      "timestamp": "2026-12-12T12:00:03Z",
+      "likes": 2,
+      "reposts": 1
+    },
+    {
+      "id": "2131711665187999950",
+      "handle": "KSAMOFA",
+      "text": "#بيان | تعرب وزارة الخارجية عن صادق تعازي ومواساة المملكة العربية السعودية لجمهورية الصومال الفيدرالية الشقيقة، إثر تحطم طائرة تابعة للجيش الصومالي، مما أسفر عن وفاة جميع ركابها.",
+      "timestamp": "2026-12-12T11:24:00Z",
+      "likes": 551,
+      "reposts": 149
+    },
+    {
+      "id": "2131711296194150864",
+      "handle": "SPAregions",
+      "text": "وزارة الخارجية تعرب عن تعازي المملكة لجمهورية الصومال الفيدرالية الشقيقة في ضحايا تحطم طائرة تابعة للجيش.\nhttps://www.spa.gov.sa/ar/w2749611\n#واس",
+      "timestamp": "2026-12-12T11:22:32Z",
+      "likes": 24,
+      "reposts": 8
+    },
+    {
+      "id": "2131705640070570235",
+      "handle": "Saudi_Gazette",
+      "text": "Eritreans flee to the mountains to escape military draft as call-up intensifies\nhttps://saudigazette.com.sa/article/666902/world/eritreans-flee-to-the-mountains-to-escape-military-draft-as-call-up-intensifies",
+      "timestamp": "2026-12-12T11:00:04Z",
+      "likes": 3,
+      "reposts": 0
+    },
+    {
+      "id": "2131690573753098606",
+      "handle": "SPAregions",
+      "text": "ضبط 8797 مخالفًا لأنظمة الإقامة والعمل وأمن الحدود خلال أسبوع.\nhttps://www.spa.gov.sa/ar/w2749558\n#وطن_بلا_مخالف\n#واس",
+      "timestamp": "2026-12-12T10:00:12Z",
+      "likes": 16,
+      "reposts": 14
+    },
+    {
+      "id": "2131690540391342439",
+      "handle": "Saudi_Gazette",
+      "text": "A cyclone made a rare landfall in the southern atolls of the Maldives early Friday, as the tiny Indian Ocean nation known for luxury tourism declared a state of national disaster, but there were no reports of significant damage.\nhttps://saudigazette.com.sa/article/666900/world/cyclone-lashes-maldives-after-triggering-floods-in-sri-lanka",
+      "timestamp": "2026-12-12T10:00:04Z",
+      "likes": 4,
+      "reposts": 4
+    },
+    {
+      "id": "2131690533042978891",
+      "handle": "MOISaudiArabia",
+      "text": "خلال أسبوع.. ضبط 8797 مخالفًا لأنظمة الإقامة والعمل وأمن الحدود.\n\n#وطن_بلا_مخالف",
+      "timestamp": "2026-12-12T10:00:02Z",
+      "likes": 72,
+      "reposts": 44
+    },
+    {
+      "id": "2131682839594770744",
+      "handle": "SPAqualitylife",
+      "text": "القصور والحصون الحجرية القديمة بعسير.. إرثٌ معماريٌّ ثريٌّ يمنح القرى القديمة هوية بصرية مميزة.\nhttps://www.spa.gov.sa/ar/w2749534\n#واس",
+      "timestamp": "2026-12-12T09:29:28Z",
+      "likes": 19,
+      "reposts": 13
+    },
+    {
+      "id": "2131675675648290872",
+      "handle": "Saudi_Gazette",
+      "text": "Thai Prime Minister Anutin Charnvirakul survived a no-confidence vote in parliament on Friday after four days of bruising and often bad-tempered debate.\nhttps://saudigazette.com.sa/article/666898/world/thai-pm-anutin-charnvirakul-survives-no-confidence-vote-in-parliament",
+      "timestamp": "2026-12-12T09:01:00Z",
+      "likes": 1,
+      "reposts": 1
+    },
+    {
+      "id": "2131675438909182024",
+      "handle": "SPAregions",
+      "text": "#ذاكرة_واس | ميناء الدمام عام 1376هـ.",
+      "timestamp": "2026-12-12T09:00:03Z",
+      "likes": 21,
+      "reposts": 16
+    },
+    {
+      "id": "2131669101391302837",
+      "handle": "spagov",
+      "text": "⁧#خادم_الحرمين_الشريفين⁩ وسمو ⁧#ولي_العهد⁩ يهنئان رئيس جمهورية كينيا بمناسبة ذكرى يوم الاستقلال لبلاده.\n⁧#واس",
+      "timestamp": "2026-12-12T08:34:52Z",
+      "likes": 154,
+      "reposts": 64
+    },
     {
       "id": "2131661580488122441",
       "handle": "SPAregions",
       "text": "\"شارع الدهناء\" أحد الروافد التجارية والسياحية لمهرجان الملك عبدالعزيز للإبل 11.\nhttps://www.spa.gov.sa/ar/w2749459\n#واس",
       "timestamp": "2026-12-12T08:04:59Z",
-      "likes": 3,
-      "reposts": 4
+      "likes": 13,
+      "reposts": 9
     },
     {
       "id": "2131660328123658339",
       "handle": "Saudi_Gazette",
       "text": "Hundreds of liberal Israelis cheered and danced in the streets of Tel Aviv Thursday evening to celebrate the swearing-in of Gadi Eisenkot’s government as they rejoiced at the fall of their longtime nemesis, Benjamin Netanyahu.\nhttps://saudigazette.com.sa/article/666897/world/jubilant-crowds-cheer-and-dance-in-tel-aviv-streets-after-netanyahus-ouster",
       "timestamp": "2026-12-12T08:00:01Z",
-      "likes": 0,
+      "likes": 1,
       "reposts": 0
     },
     {
@@ -22,7 +126,7 @@
       "handle": "Saudi_Gazette",
       "text": "A Polish-Sudanese mission has resumed excavation in Sudan’s northern desert after a hiatus imposed by war.\nhttps://saudigazette.com.sa/article/666896/world/archaeologists-resume-digging-at-site-of-medieval-cathedral-in-northern-sudan",
       "timestamp": "2026-12-12T07:00:02Z",
-      "likes": 5,
+      "likes": 6,
       "reposts": 2
     },
     {
@@ -30,8 +134,8 @@
       "handle": "SPAregions",
       "text": "مركز الملك سلمان للإغاثة يواصل ضخ المياه الصالحة للشرب للنازحين في مديرية المظفر بمحافظة تعز.\nhttps://www.spa.gov.sa/ar/w2749430\n#واس",
       "timestamp": "2026-12-12T06:39:17Z",
-      "likes": 32,
-      "reposts": 9
+      "likes": 83,
+      "reposts": 52
     },
     {
       "id": "2131630130732642584",
@@ -52,18 +156,18 @@
     {
       "id": "2131599928233284093",
       "handle": "SPAregions",
-      "text": "#الأرصاد: توقعات سماء غائمة جزئيًا إلى غائمة مع هطول أمطار خفيفة إلى متوسطة على تبوك، الجوف والحدود الشمالية، وتكون خفيفة على جازان وعسير، مع تكون الضباب كذلك على مرتفعات الباحة ومكة المكرمة.\n#واس",
+      "text": "#الأرصاد: توقعات سماء غائمة جزئيًا إلى غائمة مع هطول أمطار خفيفة إلى متوسطة على تبوك، الجوف والحدود الشمالية، وتكون خفيفة على جازان وعسير، مع تكون الضباب كذلك على مرتفعات الباحة ومكة المكرمة.\n #واس",
       "timestamp": "2026-12-12T04:00:00Z",
-      "likes": 10,
-      "reposts": 5
+      "likes": 15,
+      "reposts": 11
     },
     {
       "id": "2131585223800303691",
       "handle": "SPAregions",
       "text": "التحالف: الدفاع الجوي اعترض ودمر طائرتين مسيرتين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض وغرب المملكة.\n#واس",
       "timestamp": "2026-12-12T03:01:34Z",
-      "likes": 202,
-      "reposts": 63
+      "likes": 258,
+      "reposts": 84
     },
     {
       "id": "2131569730460979572",
@@ -79,135 +183,23 @@
       "text": "سمو وزير الخارجية يعرب خلال الاتصال عن إدانة المملكة للتوغلات الإسرائيلية في عددٍ من المناطق السورية، وما صاحبها من انتهاكات واعتداءات على المدنيين، ويؤكد رفض المملكة لانتهاك سيادة سوريا وسلامة أراضيها، وموقفها الداعم لأمن الجمهورية العربية السورية واستقرارها.\n#واس",
       "timestamp": "2026-12-12T00:45:38Z",
       "likes": 6,
-      "reposts": 3
-    },
-    {
-      "id": "2131550915014672415",
-      "handle": "SPAregions",
-      "text": "سمو وزير الخارجية يجري اتصالًا هاتفيًا بوزير الخارجية السوري، بحثا خلاله العلاقات الثنائية بين البلدين الشقيقين، ومستجدات الأوضاع الإقليمية.\nhttps://www.spa.gov.sa/N2749416\n#واس",
-      "timestamp": "2026-12-12T00:45:15Z",
-      "likes": 71,
-      "reposts": 30
+      "reposts": 4
     },
     {
       "id": "2131550043954196640",
       "handle": "KSAMOFA",
       "text": "سمو وزير الخارجية الأمير #فيصل_بن_فرحان @FaisalbinFarhan يجري اتصالاً هاتفياً بمعالي وزير الخارجية والمغتربين في الجمهورية العربية السورية السيد أسعد حسن الشيباني.",
       "timestamp": "2026-12-12T00:41:47Z",
-      "likes": 525,
-      "reposts": 104
+      "likes": 743,
+      "reposts": 140
     },
     {
       "id": "2131539534055972949",
       "handle": "Saudi_Gazette",
       "text": "The US House of Representatives on Thursday for a fourth time approved a resolution intended to force Donald Trump to end the war with Iran\nhttps://saudigazette.com.sa/article/666892/world/four-republicans-join-democrats-in-house-vote-to-rebuke-trumps-war-in-iran",
       "timestamp": "2026-12-12T00:00:01Z",
-      "likes": 3,
-      "reposts": 1
-    },
-    {
-      "id": "2131519898681503932",
-      "handle": "SPAregions",
-      "text": "مشاهد من مهرجان الملك عبدالعزيز للإبل في نسخته الـ 11.\n#واس",
-      "timestamp": "2026-12-11T22:42:00Z",
-      "likes": 42,
-      "reposts": 14
-    },
-    {
-      "id": "2131510084362698753",
-      "handle": "SPAregions",
-      "text": "مركز الملك سلمان للإغاثة يدشّن مشروع الاستجابة الطارئة لحماية وإغاثة النازحين في قطاع غزة.\nhttps://www.spa.gov.sa/N2749312\n#واس",
-      "timestamp": "2026-12-11T22:03:00Z",
-      "likes": 161,
-      "reposts": 83
-    },
-    {
-      "id": "2131494972826489025",
-      "handle": "SPAregions",
-      "text": "التحالف: الدفاع الجوي اعترض ودمر صاروخين باليستيين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه الرياض.\n#واس",
-      "timestamp": "2026-12-11T21:02:57Z",
-      "likes": 515,
-      "reposts": 157
-    },
-    {
-      "id": "2131496669632184339",
-      "handle": "Saudi_Gazette",
-      "text": "#BREAKING: Coalition intercepts and destroys two ballistic missiles launched by the Houthi terrorist militia toward Riyadh.",
-      "timestamp": "2026-12-11T21:09:41Z",
-      "likes": 41,
-      "reposts": 3
-    },
-    {
-      "id": "2131494137388056627",
-      "handle": "SPAqualitylife",
-      "text": "#واس",
-      "timestamp": "2026-12-11T20:59:38Z",
-      "likes": 18,
-      "reposts": 7
-    },
-    {
-      "id": "2131493824274800848",
-      "handle": "SPAqualitylife",
-      "text": "جبال العلا.. عنصر جذب سياحي بتشكيلاتها الصخرية المتنوعة.\nhttps://www.spa.gov.sa/N2749302\n#واس",
-      "timestamp": "2026-12-11T20:58:23Z",
-      "likes": 20,
-      "reposts": 11
-    },
-    {
-      "id": "2131464686079996177",
-      "handle": "SPAqualitylife",
-      "text": "من سفوح الجبال إلى قممها.. 122 عقبة ترسم ملامح التنمية في المملكة.\nhttps://www.spa.gov.sa/N2749231\n#واس",
-      "timestamp": "2026-12-11T19:02:36Z",
-      "likes": 15,
-      "reposts": 9
-    },
-    {
-      "id": "2131460258254180498",
-      "handle": "SPAqualitylife",
-      "text": "اليوم العالمي للجبال.. جبال جازان بين تنوع التضاريس وذاكرة الصخور.\nhttps://www.spa.gov.sa/N2749211\n#واس",
-      "timestamp": "2026-12-11T18:45:00Z",
-      "likes": 283,
-      "reposts": 74
-    },
-    {
-      "id": "2131422510864294348",
-      "handle": "SPAqualitylife",
-      "text": "\"المخيم الثقافي\" بالصياهد.. تجربة ثقافية تستحضر الموروث وتعزز الهوية الوطنية.\nhttps://www.spa.gov.sa/N2749041\n#واس",
-      "timestamp": "2026-12-11T16:15:01Z",
-      "likes": 16,
-      "reposts": 5
-    },
-    {
-      "id": "2131328153847308507",
-      "handle": "MOISaudiArabia",
-      "text": "أبرز أخبار وزارة الداخلية خلال الفترة من 25 جمادى الآخرة إلى 02 رجب 1448هـ، الموافق 05 إلى 11 ديسمبر 2026م. \n\n#الداخلية_في_أسبوع",
-      "timestamp": "2026-12-11T10:00:04Z",
-      "likes": 128,
-      "reposts": 69
-    },
-    {
-      "id": "2131309677988241804",
-      "handle": "spagov",
-      "text": "#خادم_الحرمين_الشريفين وسمو #ولي_العهد يهنئان رئيس بوركينا فاسو بمناسبة ذكرى اليوم الوطني لبلاده.\n#واس",
-      "timestamp": "2026-12-11T08:46:39Z",
-      "likes": 265,
-      "reposts": 90
-    },
-    {
-      "id": "2131057603010798067",
-      "handle": "MOISaudiArabia",
-      "text": "أندية وزارة الداخلية وجمعية فوارس الرياضية توقّعان مذكرة تعاون.",
-      "timestamp": "2026-12-10T16:05:00Z",
-      "likes": 99,
-      "reposts": 51
-    },
-    {
-      "id": "2131026203528118672",
-      "handle": "MOISaudiArabia",
-      "text": "#وزارة_الداخلية تحصل على المركز الأول بجائزة الأمير نايف للأمن العربي لعام (2025) في فرع الإبداع الإعلامي الأمني.",
-      "timestamp": "2026-12-10T14:00:14Z",
-      "likes": 347,
-      "reposts": 233
+      "likes": 4,
+      "reposts": 2
     }
   ]
 }
