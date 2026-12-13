@@ -1,12 +1,60 @@
 {
-  "LAST_UPDATED": "2026-12-13T03:19:51+03:00",
+  "LAST_UPDATED": "2026-12-13T09:14:43+03:00",
   "posts": [
+    {
+      "id": "2131977418764411374",
+      "handle": "Saudi_Gazette",
+      "text": "A gunman live-streamed himself shooting people as worshipers finished afternoon prayer at a Milwaukee mosque in the United States on Friday, killing one person and injuring another before an armed witness fatally shot him.\nhttps://saudigazette.com.sa/article/666910/world/1-dead-in-targeted-attack-on-milwaukee-mosque-in-us",
+      "timestamp": "2026-12-13T05:00:01Z",
+      "likes": 3,
+      "reposts": 1
+    },
+    {
+      "id": "2131973806873088454",
+      "handle": "SPAregions",
+      "text": "التحالف: الدفاع الجوي اعترض ودمر طائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض.\n#واس",
+      "timestamp": "2026-12-13T04:45:40Z",
+      "likes": 54,
+      "reposts": 20
+    },
+    {
+      "id": "2131962319726874718",
+      "handle": "SPAregions",
+      "text": "#الأرصاد: توقعات هطول أمطار رعدية على تبوك، الجوف والحدود الشمالية تمتد إلى المنطقة الشرقية كذلك على القصيم، حائل، المدينة المنورة، مكة المكرمة، الباحة، عسير وجازان، مع رياح سطحية، كذلك على الرياض.\n#واس",
+      "timestamp": "2026-12-13T04:00:01Z",
+      "likes": 14,
+      "reposts": 10
+    },
+    {
+      "id": "2131952011255955819",
+      "handle": "SPAqualitylife",
+      "text": "أمطار على محافظة طريف بمنطقة الحدود الشمالية.\nhttps://www.spa.gov.sa/N2750012\n#واس",
+      "timestamp": "2026-12-13T03:19:03Z",
+      "likes": 8,
+      "reposts": 3
+    },
+    {
+      "id": "2131951822512279783",
+      "handle": "SPAqualitylife",
+      "text": "سياح أجانب في مهرجان الملك عبدالعزيز للإبل بنسخته الـ 11.\n#واس",
+      "timestamp": "2026-12-13T03:18:18Z",
+      "likes": 10,
+      "reposts": 4
+    },
+    {
+      "id": "2131947217703637394",
+      "handle": "Saudi_Gazette",
+      "text": "United States President Donald Trump has invited new Israeli Prime Minister Gadi Eisenkot to meet him at the White House.\nhttps://saudigazette.com.sa/article/666909/world/trump-invites-eisenkot-to-white-house",
+      "timestamp": "2026-12-13T03:00:01Z",
+      "likes": 1,
+      "reposts": 0
+    },
     {
       "id": "2131901922303222242",
       "handle": "Saudi_Gazette",
       "text": "A massive blast at a Serbian explosives factory in Baric has left an unknown number of people dead and injured more than 700 people.\nhttps://saudigazette.com.sa/article/666908/world/over-700-injured-some-killed-in-serbian-explosives-factory-blast",
       "timestamp": "2026-12-13T00:00:01Z",
-      "likes": 0,
+      "likes": 4,
       "reposts": 0
     },
     {
@@ -14,151 +62,79 @@
       "handle": "SPAregions",
       "text": "مهرجان الملك عبدالعزيز للإبل يعلن الفائزين في فئة \"جل الصفر\".\nhttps://www.spa.gov.sa/N2749973\n#واس",
       "timestamp": "2026-12-12T23:48:00Z",
-      "likes": 7,
-      "reposts": 2
+      "likes": 18,
+      "reposts": 8
     },
     {
       "id": "2131872378594722019",
       "handle": "Saudi_Gazette",
       "text": "Saudi Minister of Defense Prince Khalid bin Salman held talks with Turkish President Recep Tayyip Erdoğan in Istanbul on Saturday. The meeting was held in line with the directives of the Saudi leadership.\nhttps://saudigazette.com.sa/article/666919/saudi-arabia/saudi-defense-minister-discusses-regional-developments-with-erdogan-in-istanbul",
       "timestamp": "2026-12-12T22:02:37Z",
-      "likes": 6,
-      "reposts": 1
+      "likes": 11,
+      "reposts": 2
     },
     {
       "id": "2131866033422213502",
       "handle": "SPAregions",
       "text": "إعلان نتائج الفائزين في \"شوط الرؤية\" نهائي للون المجاهيم بمهرجان الملك عبدالعزيز للإبل 11.\nhttps://www.spa.gov.sa/N2749943\n#واس",
       "timestamp": "2026-12-12T21:37:25Z",
-      "likes": 11,
-      "reposts": 3
+      "likes": 20,
+      "reposts": 5
     },
     {
       "id": "2131858743654547880",
       "handle": "Saudi_Gazette",
       "text": "#FRONTPAGE: Saudi Crown Prince, Turkish President reaffirm commitment to deepen Makkah Alliance cooperation",
       "timestamp": "2026-12-12T21:08:27Z",
-      "likes": 2,
-      "reposts": 2
+      "likes": 9,
+      "reposts": 3
     },
     {
       "id": "2131852755216077207",
       "handle": "SPAregions",
       "text": "سمو وزير الدفاع يبحث مع رئيس هيئة الصناعات الدفاعية التركية ورؤساء ومسؤولي عدد من كبرى الشركات الصناعية في تركيا فرص توسيع التعاون، وتعزيز الشراكات، ونقل التقنيات المتقدمة وتوطينها؛ بما يسهم في تطوير القدرات العسكرية والدفاعية ودعم مستقبل قطاع الصناعات العسكرية بين البلدين.\nhttps://t.co/5F7WGO48Nl\n#واس",
       "timestamp": "2026-12-12T20:44:39Z",
-      "likes": 29,
-      "reposts": 16
-    },
-    {
-      "id": "2131851817617133954",
-      "handle": "SPAregions",
-      "text": "سمو وزير الدفاع يلتقي وزير الدفاع الوطني التركي، ويبحثان آفاق توسيع الشراكة الثنائية في المجالات العسكرية والدفاعية بين البلدين الشقيقين، ويؤكدان أهمية مواصلة التعاون والعمل المشترك تجاه القضايا والتحديات الراهنة في المنطقة؛ بما يدعم الأمن والاستقرار الإقليمي والدولي.\nhttps://t.co/NY8znTkac0\n#واس",
-      "timestamp": "2026-12-12T20:40:55Z",
-      "likes": 48,
-      "reposts": 17
+      "likes": 54,
+      "reposts": 24
     },
     {
       "id": "2131848904215769097",
       "handle": "spagov",
       "text": "بتوجيه من القيادة.. سمو وزير الدفاع يلتقي رئيس جمهورية تركيا.\nhttps://www.spa.gov.sa/N2749948\n#واس",
       "timestamp": "2026-12-12T20:29:21Z",
-      "likes": 454,
-      "reposts": 262
+      "likes": 903,
+      "reposts": 326
     },
     {
-      "id": "2131828553989640672",
-      "handle": "SPAregions",
-      "text": "RT @SPAqualitylife: السحب المنخفضة ترسم ملامح الجمال على قمم عسير.\n#واس",
-      "timestamp": "2026-12-12T19:08:29Z",
+      "id": "2131830469415129485",
+      "handle": "MOISaudiArabia",
+      "text": "RT @security_gov: في قبضة رجال الأمن.\n\n#تم_القبض",
+      "timestamp": "2026-12-12T19:16:06Z",
       "likes": 0,
-      "reposts": 5
+      "reposts": 122
     },
     {
       "id": "2131828483135353279",
       "handle": "SPAqualitylife",
       "text": "السحب المنخفضة ترسم ملامح الجمال على قمم عسير.\n#واس",
       "timestamp": "2026-12-12T19:08:12Z",
-      "likes": 4,
-      "reposts": 5
-    },
-    {
-      "id": "2131826424302403618",
-      "handle": "Saudi_Gazette",
-      "text": "Saudi Crown Prince and Prime Minister Mohammed bin Salman held a phone call on Saturday with Turkish President Recep Tayyip Erdoğan.\nhttps://saudigazette.com.sa/article/666916/saudi-arabia/saudi-crown-prince-turkish-president-reaffirm-commitment-to-deepen-makkah-alliance-cooperation",
-      "timestamp": "2026-12-12T19:00:01Z",
-      "likes": 4,
-      "reposts": 1
-    },
-    {
-      "id": "2131822475101065393",
-      "handle": "SPAregions",
-      "text": "مهرجان الملك عبدالعزيز للإبل يعلن الفائزين في شوط \"دق بكار الوضح\".\nhttps://www.spa.gov.sa/N2749837\n#واس",
-      "timestamp": "2026-12-12T18:44:20Z",
-      "likes": 6,
-      "reposts": 5
-    },
-    {
-      "id": "2131811324187570241",
-      "handle": "Saudi_Gazette",
-      "text": "Saudi Arabia has won five medals at the World Robot Olympiad (WRO) International Final 2026. These include two gold medals and three bronze medals.\nhttps://saudigazette.com.sa/article/666915/saudi-arabia/saudi-arabia-has-won-five-medals-at-the-world-robot-olympiad-wro-international-final-2026",
-      "timestamp": "2026-12-12T18:00:01Z",
-      "likes": 10,
-      "reposts": 4
-    },
-    {
-      "id": "2131806480810582083",
-      "handle": "SPAregions",
-      "text": "RT @SPAqualitylife: أجواء مرتفعات جبل اللوز هذا المساء.\n#واس",
-      "timestamp": "2026-12-12T17:40:46Z",
-      "likes": 0,
-      "reposts": 12
+      "likes": 40,
+      "reposts": 21
     },
     {
       "id": "2131800582231101932",
       "handle": "SPAqualitylife",
       "text": "براري الحدود الشمالية.. وجهات طبيعية تتجدد جاذبيتها في الشتاء.\n#واس",
       "timestamp": "2026-12-12T17:17:20Z",
-      "likes": 11,
-      "reposts": 8
+      "likes": 32,
+      "reposts": 15
     },
     {
       "id": "2131800316689764478",
       "handle": "SPAqualitylife",
       "text": "تموّجات السحب تزيّن سماء الوجه عند الغروب.\n#واس",
       "timestamp": "2026-12-12T17:16:17Z",
-      "likes": 8,
-      "reposts": 11
-    },
-    {
-      "id": "2131797095984316497",
-      "handle": "SPAqualitylife",
-      "text": "أجواء مرتفعات جبل اللوز هذا المساء.\n#واس",
-      "timestamp": "2026-12-12T17:03:29Z",
-      "likes": 16,
-      "reposts": 12
-    },
-    {
-      "id": "2131796225460486572",
-      "handle": "Saudi_Gazette",
-      "text": "Saudi air defenses intercepted and destroyed two ballistic missiles launched by the terrorist Houthi militia toward Riyadh, said Maj. Gen. Turki Al-Maliki, spokesperson of the Coalition to Restore Legitimacy in Yemen.\nhttps://saudigazette.com.sa/article/666914/saudi-arabia/saudi-air-defenses-intercept-houthi-missiles-drones-launched-toward-riyadh-western-region",
-      "timestamp": "2026-12-12T17:00:01Z",
-      "likes": 13,
-      "reposts": 4
-    },
-    {
-      "id": "2131780091931660761",
-      "handle": "Saudi_Gazette",
-      "text": "Minister of Foreign Affairs Prince Faisal bin Farhan held a phone call with Syrian Minister of Foreign Affairs and Expatriates Asaad Al-Shaibani.\nhttps://saudigazette.com.sa/article/666913/saudi-arabia/saudi-fm-slams-israeli-incursions-in-call-with-syrian-counterpart",
-      "timestamp": "2026-12-12T15:55:55Z",
-      "likes": 7,
-      "reposts": 2
-    },
-    {
-      "id": "2131768941747802453",
-      "handle": "SPAregions",
-      "text": "سمو وزير الثقافة ونظيرته الهيلينية يوقعان برنامجًا تنفيذيًا بين الوزارتين ويحضران توقيع ثلاثة برامج تنفيذية في مجال المتاحف.\nhttps://www.spa.gov.sa/N2749751\n#واس",
-      "timestamp": "2026-12-12T15:11:36Z",
-      "likes": 46,
+      "likes": 21,
       "reposts": 14
     },
     {
@@ -166,48 +142,88 @@
       "handle": "KSAMOFA",
       "text": "سمو #ولي_العهد يجري اتصالًا هاتفيًا بالرئيس التركي",
       "timestamp": "2026-12-12T14:35:59Z",
-      "likes": 533,
-      "reposts": 165
-    },
-    {
-      "id": "2131756890459681161",
-      "handle": "SPAqualitylife",
-      "text": "مشاهد آسرة للسحب تزيّن السواحل بمحافظة حقل.\n#واس",
-      "timestamp": "2026-12-12T14:23:43Z",
-      "likes": 24,
-      "reposts": 10
+      "likes": 782,
+      "reposts": 221
     },
     {
       "id": "2131754720226336856",
       "handle": "KSAMOFA",
       "text": "#خادم_الحرمين_الشريفين وسمو #ولي_العهد يهنئان رئيس جمهورية كينيا بمناسبة ذكرى يوم الاستقلال لبلاده.",
       "timestamp": "2026-12-12T14:15:06Z",
-      "likes": 135,
-      "reposts": 38
+      "likes": 180,
+      "reposts": 57
     },
     {
       "id": "2131751328300810635",
       "handle": "spagov",
       "text": "سمو #ولي_العهد والرئيس التركي يستعرضان هاتفيًا مخرجات اللجنة الإستراتيجية السياسية والدفاعية لحلف مكة الدفاعي، ويؤكدان أهمية مواصلة الجهود في تعزيز مسيرة التعاون المشترك ومسارات التنسيق والتكامل في مواجهة التحديات الإقليمية، ويبحثان العلاقات الثنائية بين البلدين الشقيقين، وسبل تعزيزها وتطويرها في مختلف المجالات.\nhttps://t.co/aKU3BAG0Ht\n#واس",
       "timestamp": "2026-12-12T14:01:37Z",
-      "likes": 769,
-      "reposts": 462
+      "likes": 917,
+      "reposts": 539
     },
     {
       "id": "2131743372561842624",
       "handle": "MOISaudiArabia",
       "text": "#حماة_الثغور .. فخر الحاضر وسند المستقبل.",
       "timestamp": "2026-12-12T13:30:00Z",
-      "likes": 1758,
-      "reposts": 706
+      "likes": 2177,
+      "reposts": 877
     },
     {
-      "id": "2131737798726365669",
-      "handle": "SPAregions",
-      "text": "RT @SPAqualitylife: صورة من السعودية | شاطئ الحريضة في منطقة عسير.\n#واس",
-      "timestamp": "2026-12-12T13:07:51Z",
-      "likes": 0,
-      "reposts": 7
+      "id": "2131711665187999950",
+      "handle": "KSAMOFA",
+      "text": "#بيان | تعرب وزارة الخارجية عن صادق تعازي ومواساة المملكة العربية السعودية لجمهورية الصومال الفيدرالية الشقيقة، إثر تحطم طائرة تابعة للجيش الصومالي، مما أسفر عن وفاة جميع ركابها.",
+      "timestamp": "2026-12-12T11:24:00Z",
+      "likes": 1348,
+      "reposts": 386
+    },
+    {
+      "id": "2131690533042978891",
+      "handle": "MOISaudiArabia",
+      "text": "خلال أسبوع.. ضبط 8797 مخالفًا لأنظمة الإقامة والعمل وأمن الحدود.\n\n#وطن_بلا_مخالف",
+      "timestamp": "2026-12-12T10:00:02Z",
+      "likes": 176,
+      "reposts": 94
+    },
+    {
+      "id": "2131669101391302837",
+      "handle": "spagov",
+      "text": "⁧#خادم_الحرمين_الشريفين⁩ وسمو ⁧#ولي_العهد⁩ يهنئان رئيس جمهورية كينيا بمناسبة ذكرى يوم الاستقلال لبلاده.\n⁧#واس",
+      "timestamp": "2026-12-12T08:34:52Z",
+      "likes": 255,
+      "reposts": 95
+    },
+    {
+      "id": "2131550043954196640",
+      "handle": "KSAMOFA",
+      "text": "سمو وزير الخارجية الأمير #فيصل_بن_فرحان @FaisalbinFarhan يجري اتصالاً هاتفياً بمعالي وزير الخارجية والمغتربين في الجمهورية العربية السورية السيد أسعد حسن الشيباني.",
+      "timestamp": "2026-12-12T00:41:47Z",
+      "likes": 950,
+      "reposts": 181
+    },
+    {
+      "id": "2131407658943123618",
+      "handle": "KSAMOFA",
+      "text": "#خادم_الحرمين_الشريفين وسمو #ولي_العهد يهنئان رئيس بوركينا فاسو بمناسبة ذكرى اليوم الوطني لبلاده.",
+      "timestamp": "2026-12-11T15:16:00Z",
+      "likes": 156,
+      "reposts": 42
+    },
+    {
+      "id": "2131328153847308507",
+      "handle": "MOISaudiArabia",
+      "text": "أبرز أخبار وزارة الداخلية خلال الفترة من 25 جمادى الآخرة إلى 02 رجب 1448هـ، الموافق 05 إلى 11 ديسمبر 2026م. \n\n#الداخلية_في_أسبوع",
+      "timestamp": "2026-12-11T10:00:04Z",
+      "likes": 146,
+      "reposts": 74
+    },
+    {
+      "id": "2131309677988241804",
+      "handle": "spagov",
+      "text": "#خادم_الحرمين_الشريفين وسمو #ولي_العهد يهنئان رئيس بوركينا فاسو بمناسبة ذكرى اليوم الوطني لبلاده.\n#واس",
+      "timestamp": "2026-12-11T08:46:39Z",
+      "likes": 285,
+      "reposts": 94
     }
   ]
 }
